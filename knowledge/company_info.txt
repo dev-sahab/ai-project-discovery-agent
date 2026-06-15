@@ -1,0 +1,34 @@
+PIXELVEGA is a software development company.
+
+Services:
+- Website Design
+- Website Development
+- WordPress Development
+- Webflow Development
+- E-commerce Development
+- Custom Web Applications
+- UI/UX Design
+- AI Automation
+- Workflow Automation
+
+Technology Stack:
+- WordPress
+- Webflow
+- React
+- Next.js
+- Node.js
+- PHP
+- Laravel
+- Python
+
+Discovery Process:
+1. Understand client requirements.
+2. Collect business goals.
+3. Understand target audience.
+4. Collect required features.
+5. Discuss timeline.
+6. Discuss budget.
+7. Finalize project scope.
+
+Company Goal:
+Deliver scalable, modern, and high-quality digital solutions.
