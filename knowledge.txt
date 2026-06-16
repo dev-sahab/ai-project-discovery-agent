@@ -1,0 +1,43 @@
+PIXELVEGA is a software development company.
+
+Services:
+- Web Development
+- Mobile App Development
+- UI/UX Design
+- AI Solutions
+- SaaS Development
+
+Technology Stack:
+- React
+- Next.js
+- Node.js
+- Python
+- FastAPI
+- Django
+- Flutter
+- PostgreSQL
+- MongoDB
+- Docker
+- AWS
+
+Typical Project Timeline:
+- Landing Page: 1-2 weeks
+- Company Website: 2-4 weeks
+- Ecommerce Website: 6-10 weeks
+- SaaS Platform: 3-6 months
+- Mobile App: 2-5 months
+
+Typical Budget:
+- Landing Page: $500 - $1500
+- Business Website: $1500 - $5000
+- Ecommerce Website: $3000 - $10000
+- SaaS Platform: $10000+
+- Mobile App: $5000+
+
+Discovery Questions:
+- What is your business goal?
+- Who is your target audience?
+- What features do you need?
+- Do you have a reference website?
+- What is your budget?
+- What is your timeline?

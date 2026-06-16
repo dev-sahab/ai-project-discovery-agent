@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>PIXELVEGA AI Assistant</title>
+
+    <link rel="stylesheet" href="./frontend/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="left-panel">
+        <h1>🤖 PIXELVEGA</h1>
+
+        <p>AI Project Discovery Assistant</p>
+
+        <div id="chat-box"></div>
+
+        <div class="input-area">
+          <input
+            type="text"
+            id="message"
+            placeholder="Describe your project..."
+          />
+
+          <button id="send-btn">Send</button>
+        </div>
+      </div>
+
+      <div class="right-panel">
+        <h2>📋 Project Information</h2>
+
+        <div id="project-state">Waiting for conversation...</div>
+      </div>
+    </div>
+
+    <script src="./frontend/app.js"></script>
+  </body>
+</html>
