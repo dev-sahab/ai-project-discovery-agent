@@ -1,6 +1,7 @@
 venv/
-.env
 __pycache__/
 
 chroma_db/
 *.pyc
+config.bat
+node_modules

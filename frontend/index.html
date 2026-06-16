@@ -2,40 +2,68 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>PIXELVEGA AI Assistant</title>
-
+    <title>AI Project Discovery</title>
     <link rel="stylesheet" href="./frontend/style.css" />
   </head>
 
   <body>
-    <div class="container">
-      <div class="left-panel">
-        <h1>🤖 PIXELVEGA</h1>
+    <main class="app-shell">
+      <section class="chat-panel" aria-label="Project discovery chat">
+        <header class="chat-header">
+          <div class="brand-mark">Q</div>
+          <div>
+            <p class="eyebrow">Quantum Devs</p>
+            <h1>AI Project Discovery</h1>
+          </div>
+        </header>
 
-        <p>AI Project Discovery Assistant</p>
+        <div id="chat-box" class="chat-history" aria-live="polite">
+          <div class="welcome-message">
+            <div class="assistant-avatar">AI</div>
+            <div class="message ai">
+              <p class="message-author">Mitu</p>
+              <p>
+                Tell me about the software project you want to build. I will
+                help shape the requirements and keep the project brief updated.
+              </p>
+            </div>
+          </div>
+        </div>
 
-        <div id="chat-box"></div>
-
-        <div class="input-area">
+        <form class="input-area" id="chat-form">
           <input
             type="text"
             id="message"
+            autocomplete="off"
             placeholder="Describe your project..."
+            aria-label="Message"
           />
+          <button id="send-btn" type="submit" aria-label="Send message">
+            <span>Send</span>
+            <span class="send-icon">-></span>
+          </button>
+        </form>
+      </section>
 
-          <button id="send-btn">Send</button>
+      <aside class="right-panel" aria-label="Project information">
+        <div class="project-card">
+          <div class="project-card-header">
+            <div>
+              <p class="eyebrow">Live Brief</p>
+              <h2>Project Information</h2>
+            </div>
+            <span class="status-pill ready" id="status-indicator">Ready</span>
+          </div>
+
+          <div id="project-state" class="project-state">
+            <div class="empty-state">
+              Start the conversation to generate your project brief.
+            </div>
+          </div>
         </div>
-      </div>
-
-      <div class="right-panel">
-        <h2>📋 Project Information</h2>
-
-        <div id="project-state">Waiting for conversation...</div>
-      </div>
-    </div>
+      </aside>
+    </main>
 
     <script src="./frontend/app.js"></script>
   </body>

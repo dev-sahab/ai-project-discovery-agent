@@ -12,6 +12,6 @@ Project Summary
 
 {project_info}
 
-Thank you for choosing PIXELVEGA.
+Thank you for choosing Quantum Devs.
 Our team will review your requirements and contact you shortly.
 """

@@ -1,4 +1,4 @@
-# 🤖 PIXELVEGA AI Project Discovery Assistant
+# 🤖 Quantum Devs Project Discovery Assistant
 
 An AI-powered Project Discovery Assistant that helps clients describe their software project requirements through a natural conversation.
 

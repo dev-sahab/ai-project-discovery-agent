@@ -6,7 +6,7 @@ from pydantic import BaseModel
 
 from services.chat_service import chat
 
-app = FastAPI(title="PIXELVEGA AI Project Discovery API")
+app = FastAPI(title="Quantum Devs Mitu Project Discovery API")
 
 app.add_middleware(
     CORSMiddleware,
